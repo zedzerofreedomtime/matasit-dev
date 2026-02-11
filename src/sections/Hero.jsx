@@ -58,12 +58,12 @@ function Hero() {
       <div className="relative z-10">
         <motion.h1
           variants={textItem}
-          className=" font-bold leading-none text-white m-0 text-[clamp(3.5rem,10vw,15rem)] " >
+          className=" font-bold leading-none text-white m-0 text-[clamp(5.5rem,5vw,10rem)] " >
           HI, I&apos;M {HERO.name}
         </motion.h1>
         <motion.h2
           variants={textItem}
-          className=" font-bold leading-none -mt-2 text-transparent text-[clamp(3rem,9vw,11rem)] [-webkit-text-stroke:clamp(1px,0.15vw,3px)_white] " >
+          className=" font-bold leading-none -mt-2 text-transparent text-[clamp(2rem,5vw,10rem)] [-webkit-text-stroke:clamp(1px,0.15vw,3px)_white] " >
           {HERO.greet4}
         </motion.h2>
       </div>
@@ -71,7 +71,7 @@ function Hero() {
       {/* Decorative Image */}
       <motion.img
         variants={imageItem}
-        src="Hero/Hero3.jpg"
+        src="https://img2.pic.in.th/1723951980165.jpg"
         alt="decorative"
         className="
           absolute top-1/2 -translate-y-1/2

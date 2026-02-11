@@ -456,15 +456,15 @@ export const CLOUDS = [
 
 export const SOCIAL_MEDIA_LINKS = [
   {
-    href: "https://www.facebook.com/pacharaaaaaaa",
+    href: "https://www.facebook.com/methasit.sangwaree/",
     icon: <FaFacebook fontSize={50} className="hover:opacity-80" />,
   },
   {
-    href: "https://www.instagram.com/axm.pcr/",
+    href: "https://www.instagram.com/friend_zed/",
     icon: <FaInstagram fontSize={50} className="hover:opacity-80" />,
   },
   {
-    href: "https://github.com/Pachared42",
+    href: "https://github.com/zedzerofreedomtime",
     icon: <FaGithub fontSize={50} className="hover:opacity-80" />,
   },
 ];
